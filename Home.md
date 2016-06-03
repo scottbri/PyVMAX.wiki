@@ -1,4 +1,6 @@
-Welcome to the PyVMAX wiki!
+####Table of Contents
+Vision of the Project (below)
+API Tips Tricks and Wishlist
 
 ### Vision
 * The goal of the PyVMAX project is foremost to be a complete python implementation of the VMAX REST API.  It's for devs who want to integrate with the VMAX programmatically.
