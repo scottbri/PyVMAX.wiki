@@ -1,5 +1,5 @@
 ####Table of Contents
-Vision of the Project (below)
+Vision of the Project (below)   
 [API Tips Tricks and Wishlist](https://github.com/scottbri/PyVMAX/wiki/API-Issues---Gotchas---Wishlist)
 
 ### Vision
